@@ -1,0 +1,141 @@
+{
+  "version": "2026-11",
+  "owner": "Retail chain management (fictional rules for hackathon)",
+  "formula": "price = base_price[category] x condition_factor x brand_factor x zone_factor x season_factor, then round to price ending, then clamp to [min_price, max_price_without_approval]",
+  "base_price_eur": {
+    "VAA-NAI-TAK": 12.0,
+    "VAA-NAI-NEU": 6.0,
+    "VAA-NAI-MEK": 7.0,
+    "VAA-NAI-HOU": 6.0,
+    "VAA-MIE-TAK": 12.0,
+    "VAA-MIE-PAI": 5.0,
+    "VAA-MIE-HOU": 6.0,
+    "VAA-LAS": 3.0,
+    "KEN": 8.0,
+    "AST-KAH": 3.0,
+    "AST-LAU": 3.0,
+    "AST-LAS": 3.0,
+    "KEI": 4.0,
+    "KIR-ROM": 2.0,
+    "KIR-LAS": 1.5,
+    "KIR-TIE": 2.5,
+    "MED": 2.0,
+    "ELE-PIE": 8.0,
+    "ELE-VIH": 10.0,
+    "LEL": 3.0,
+    "KOT": 4.0,
+    "SIS": 4.0,
+    "HUO-PIE": 20.0,
+    "HUO-ISO": 45.0,
+    "URH": 8.0,
+    "LAU": 5.0
+  },
+  "condition_factor": {
+    "uusi": 1.8,
+    "erinomainen": 1.3,
+    "hyvä": 1.0,
+    "kohtalainen": 0.6,
+    "huono": 0.3
+  },
+  "brand_tier_factor": {
+    "premium": 2.5,
+    "mid": 1.4,
+    "basic": 1.0
+  },
+  "brand_tiers": {
+    "premium": [
+      "Marimekko",
+      "Iittala",
+      "Arabia",
+      "Moomin Arabia",
+      "Fiskars",
+      "Artek",
+      "Filippa K",
+      "Acne Studios",
+      "Canada Goose",
+      "Moncler",
+      "Arc'teryx",
+      "Rörstrand",
+      "Nuutajärvi",
+      "Kalevala Koru",
+      "Ecco",
+      "Hugo Boss",
+      "Ralph Lauren"
+    ],
+    "mid": [
+      "Reima",
+      "Halti",
+      "Luhta",
+      "Didriksons",
+      "Levi's",
+      "Lee",
+      "Nike",
+      "Adidas",
+      "Helly Hansen",
+      "Fjällräven",
+      "Tommy Hilfiger",
+      "Esprit",
+      "Moccamaster",
+      "Philips",
+      "Kitchenaid",
+      "Pentik",
+      "Lego",
+      "Brio",
+      "Kuoma",
+      "Icebug"
+    ],
+    "basic": [
+      "H&M",
+      "Lindex",
+      "KappAhl",
+      "Cubus",
+      "Seppälä",
+      "Dressmann",
+      "Zara",
+      "Ikea",
+      "Pirkka",
+      "Kesko",
+      "Tchibo",
+      "Clas Ohlson",
+      "Jysk",
+      "Primark",
+      "—"
+    ]
+  },
+  "zone_factor": {
+    "A": 1.1,
+    "B": 1.0
+  },
+  "season_factor": {
+    "description": "Seasonal items priced up in season and down out of season (by date the item is registered).",
+    "winter_items_in_season_months": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "summer_items_in_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "in_season": 1.15,
+    "off_season": 0.85
+  },
+  "price_endings": "Below 10 EUR round to nearest 0.50. 10–50 EUR round to nearest 1.00. Above 50 EUR round to nearest 5.00.",
+  "min_price_eur": 1.0,
+  "max_price_without_approval_eur": 150.0,
+  "special_rules": [
+    "Sets (e.g. 6 cups of same series): price = single-item price x quantity x 0.8",
+    "Electronics not tested: x0.5 and text 'Testaamaton / Untested' on label",
+    "Incomplete games/puzzles: x0.5, mark 'Puutteellinen'",
+    "Items with 'huono' condition in clothing are not sold – route to textile recycling",
+    "Children's car seats, cribs, helmets and cosmetics are not accepted for resale (safety) – route to disposal",
+    "If the item matches a row in reference_market_prices.csv, recommend at least that row's typical_resale_low_eur (charity stores price at the low end of the resale market)",
+    "Collector items (e.g. rare Arabia series, Kalevala Koru) with suggested price above 150 EUR need store manager approval"
+  ],
+  "markdown_policy": "Unsold after 21 days: -30%. After 42 days: -50%. After 63 days: move to bulk/recycling."
+}

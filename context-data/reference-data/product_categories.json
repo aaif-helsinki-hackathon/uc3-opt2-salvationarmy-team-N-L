@@ -1,0 +1,294 @@
+[
+  {
+    "category_code": "VAA-NAI-TAK",
+    "name_fi": "Naisten takit",
+    "name_en": "Women's coats & jackets",
+    "main_category": "VAA",
+    "attributes": [
+      "brand",
+      "size",
+      "color",
+      "material",
+      "season"
+    ]
+  },
+  {
+    "category_code": "VAA-NAI-NEU",
+    "name_fi": "Naisten neuleet",
+    "name_en": "Women's knitwear",
+    "main_category": "VAA",
+    "attributes": [
+      "brand",
+      "size",
+      "color",
+      "material"
+    ]
+  },
+  {
+    "category_code": "VAA-NAI-MEK",
+    "name_fi": "Mekot",
+    "name_en": "Dresses",
+    "main_category": "VAA",
+    "attributes": [
+      "brand",
+      "size",
+      "color",
+      "material"
+    ]
+  },
+  {
+    "category_code": "VAA-NAI-HOU",
+    "name_fi": "Naisten housut ja farkut",
+    "name_en": "Women's trousers & jeans",
+    "main_category": "VAA",
+    "attributes": [
+      "brand",
+      "size",
+      "color"
+    ]
+  },
+  {
+    "category_code": "VAA-MIE-TAK",
+    "name_fi": "Miesten takit",
+    "name_en": "Men's coats & jackets",
+    "main_category": "VAA",
+    "attributes": [
+      "brand",
+      "size",
+      "color",
+      "material",
+      "season"
+    ]
+  },
+  {
+    "category_code": "VAA-MIE-PAI",
+    "name_fi": "Miesten paidat",
+    "name_en": "Men's shirts",
+    "main_category": "VAA",
+    "attributes": [
+      "brand",
+      "size",
+      "color"
+    ]
+  },
+  {
+    "category_code": "VAA-MIE-HOU",
+    "name_fi": "Miesten housut ja farkut",
+    "name_en": "Men's trousers & jeans",
+    "main_category": "VAA",
+    "attributes": [
+      "brand",
+      "size",
+      "color"
+    ]
+  },
+  {
+    "category_code": "VAA-LAS",
+    "name_fi": "Lasten vaatteet",
+    "name_en": "Children's clothing",
+    "main_category": "VAA",
+    "attributes": [
+      "brand",
+      "size_cm",
+      "color",
+      "season"
+    ]
+  },
+  {
+    "category_code": "KEN",
+    "name_fi": "Kengät",
+    "name_en": "Shoes",
+    "main_category": "KEN",
+    "attributes": [
+      "brand",
+      "size_eu",
+      "color",
+      "material"
+    ]
+  },
+  {
+    "category_code": "AST-KAH",
+    "name_fi": "Kahvikupit ja mukit",
+    "name_en": "Cups & mugs",
+    "main_category": "AST",
+    "attributes": [
+      "brand",
+      "series",
+      "quantity"
+    ]
+  },
+  {
+    "category_code": "AST-LAU",
+    "name_fi": "Lautaset ja kulhot",
+    "name_en": "Plates & bowls",
+    "main_category": "AST",
+    "attributes": [
+      "brand",
+      "series",
+      "quantity"
+    ]
+  },
+  {
+    "category_code": "AST-LAS",
+    "name_fi": "Lasit",
+    "name_en": "Glassware",
+    "main_category": "AST",
+    "attributes": [
+      "brand",
+      "series",
+      "quantity"
+    ]
+  },
+  {
+    "category_code": "KEI",
+    "name_fi": "Keittiövälineet",
+    "name_en": "Kitchen utensils & cookware",
+    "main_category": "KEI",
+    "attributes": [
+      "brand",
+      "material"
+    ]
+  },
+  {
+    "category_code": "KIR-ROM",
+    "name_fi": "Romaanit",
+    "name_en": "Novels",
+    "main_category": "KIR",
+    "attributes": [
+      "author",
+      "title",
+      "language",
+      "format"
+    ]
+  },
+  {
+    "category_code": "KIR-LAS",
+    "name_fi": "Lastenkirjat",
+    "name_en": "Children's books",
+    "main_category": "KIR",
+    "attributes": [
+      "author",
+      "title",
+      "language"
+    ]
+  },
+  {
+    "category_code": "KIR-TIE",
+    "name_fi": "Tietokirjat",
+    "name_en": "Non-fiction",
+    "main_category": "KIR",
+    "attributes": [
+      "author",
+      "title",
+      "language"
+    ]
+  },
+  {
+    "category_code": "MED",
+    "name_fi": "Levyt ja elokuvat",
+    "name_en": "Records, CDs & DVDs",
+    "main_category": "MED",
+    "attributes": [
+      "format",
+      "artist_or_title"
+    ]
+  },
+  {
+    "category_code": "ELE-PIE",
+    "name_fi": "Pienkoneet",
+    "name_en": "Small appliances",
+    "main_category": "ELE",
+    "attributes": [
+      "brand",
+      "model",
+      "tested"
+    ]
+  },
+  {
+    "category_code": "ELE-VIH",
+    "name_fi": "Viihde-elektroniikka",
+    "name_en": "Consumer electronics",
+    "main_category": "ELE",
+    "attributes": [
+      "brand",
+      "model",
+      "tested"
+    ]
+  },
+  {
+    "category_code": "LEL",
+    "name_fi": "Lelut ja pelit",
+    "name_en": "Toys & games",
+    "main_category": "LEL",
+    "attributes": [
+      "brand",
+      "complete",
+      "age"
+    ]
+  },
+  {
+    "category_code": "KOT",
+    "name_fi": "Kodintekstiilit",
+    "name_en": "Home textiles",
+    "main_category": "KOT",
+    "attributes": [
+      "brand",
+      "size",
+      "material",
+      "color"
+    ]
+  },
+  {
+    "category_code": "SIS",
+    "name_fi": "Sisustus",
+    "name_en": "Home decor",
+    "main_category": "SIS",
+    "attributes": [
+      "brand",
+      "material",
+      "color"
+    ]
+  },
+  {
+    "category_code": "HUO-PIE",
+    "name_fi": "Pienhuonekalut",
+    "name_en": "Small furniture",
+    "main_category": "HUO",
+    "attributes": [
+      "material",
+      "dimensions_cm"
+    ]
+  },
+  {
+    "category_code": "HUO-ISO",
+    "name_fi": "Huonekalut",
+    "name_en": "Large furniture",
+    "main_category": "HUO",
+    "attributes": [
+      "material",
+      "dimensions_cm"
+    ]
+  },
+  {
+    "category_code": "URH",
+    "name_fi": "Urheilu ja ulkoilu",
+    "name_en": "Sports & outdoor",
+    "main_category": "URH",
+    "attributes": [
+      "brand",
+      "size",
+      "type"
+    ]
+  },
+  {
+    "category_code": "LAU",
+    "name_fi": "Laukut ja asusteet",
+    "name_en": "Bags & accessories",
+    "main_category": "LAU",
+    "attributes": [
+      "brand",
+      "material",
+      "color"
+    ]
+  }
+]

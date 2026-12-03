@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Product record",
+  "type": "object",
+  "required": [
+    "product_id",
+    "store_id",
+    "category_code",
+    "title_fi",
+    "condition",
+    "final_price_eur",
+    "price_source",
+    "registered_at",
+    "registered_by"
+  ],
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "pattern": "^PA-S\\d{2}-\\d{8}$",
+      "description": "PA-<store>-<running number>"
+    },
+    "store_id": {
+      "type": "string"
+    },
+    "category_code": {
+      "type": "string"
+    },
+    "title_fi": {
+      "type": "string"
+    },
+    "description_fi": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "attributes": {
+      "type": "object"
+    },
+    "condition": {
+      "enum": [
+        "uusi",
+        "erinomainen",
+        "hyvä",
+        "kohtalainen",
+        "huono"
+      ]
+    },
+    "recommended_price_eur": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "final_price_eur": {
+      "type": "number"
+    },
+    "price_source": {
+      "enum": [
+        "employee",
+        "ai_recommendation_accepted",
+        "ai_recommendation_adjusted"
+      ]
+    },
+    "label_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "route": {
+      "enum": [
+        "sell",
+        "textile_recycling",
+        "disposal",
+        "manager_approval"
+      ]
+    },
+    "input_mode": {
+      "enum": [
+        "voice",
+        "voice+ai",
+        "camera+voice"
+      ]
+    },
+    "registered_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "registered_by": {
+      "type": "string"
+    }
+  }
+}

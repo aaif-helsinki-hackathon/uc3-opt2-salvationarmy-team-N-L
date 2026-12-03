@@ -1,0 +1,91 @@
+[
+  {
+    "product_id": "PA-S01-00000001",
+    "store_id": "S01",
+    "category_code": "AST-LAS",
+    "title_fi": "Iittala Aalto-maljakko 150mm",
+    "condition": "erinomainen",
+    "recommended_price_eur": 30.0,
+    "final_price_eur": 30.0,
+    "price_source": "ai_recommendation_accepted",
+    "label_notes": [],
+    "route": "sell",
+    "input_mode": "voice+ai",
+    "registered_at": "2026-12-03T14:18:39+02:00",
+    "registered_by": "E194",
+    "description_fi": "Kirkas, erinomainen kunto, ei lohkeamia.",
+    "brand": "Iittala",
+    "attributes": {
+      "color": "kirkas",
+      "dimensions_cm": "150 mm"
+    }
+  },
+  {
+    "product_id": "PA-S04-00000001",
+    "store_id": "S04",
+    "category_code": "ELE-VIH",
+    "title_fi": "Sony bluetooth-kaiutin",
+    "condition": "kohtalainen",
+    "recommended_price_eur": 10.0,
+    "final_price_eur": 10.0,
+    "price_source": "ai_recommendation_accepted",
+    "label_notes": [
+      "Testaamaton / Untested"
+    ],
+    "route": "sell",
+    "input_mode": "voice+ai",
+    "registered_at": "2026-12-03T14:18:45+02:00",
+    "registered_by": "E127",
+    "description_fi": "Ei laturia mukana, en ole testannut.",
+    "brand": "Sony",
+    "attributes": {
+      "color": "musta",
+      "quantity": 1,
+      "tested": false
+    }
+  },
+  {
+    "product_id": "PA-S14-00000001",
+    "store_id": "S14",
+    "category_code": "VAA-MIE-PAI",
+    "title_fi": "Hugo Boss kauluspaita 41",
+    "condition": "uusi",
+    "recommended_price_eur": 22.0,
+    "final_price_eur": 22.0,
+    "price_source": "ai_recommendation_accepted",
+    "label_notes": [],
+    "route": "sell",
+    "input_mode": "voice+ai",
+    "registered_at": "2026-12-03T14:18:50+02:00",
+    "registered_by": "E115",
+    "description_fi": "Ljusblå, nyskick.",
+    "brand": "Hugo Boss",
+    "attributes": {
+      "size": "41",
+      "color": "vaaleansininen",
+      "quantity": 1,
+      "type": "kauluspaita"
+    }
+  },
+  {
+    "product_id": "PA-S01-00000002",
+    "store_id": "S01",
+    "category_code": "VAA-MIE-PAI",
+    "title_fi": "Valkoinen miesten paita M",
+    "condition": "hyvä",
+    "recommended_price_eur": 5.5,
+    "final_price_eur": 5.5,
+    "price_source": "ai_recommendation_accepted",
+    "label_notes": [],
+    "route": "sell",
+    "input_mode": "voice+ai",
+    "registered_at": "2026-12-03T14:30:03+02:00",
+    "registered_by": "E194",
+    "description_fi": "Kunto on hyvä.",
+    "attributes": {
+      "size": "M",
+      "color": "valkoinen",
+      "quantity": 1
+    }
+  }
+]

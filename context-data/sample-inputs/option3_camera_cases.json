@@ -1,0 +1,42 @@
+[
+  {
+    "case_id": "CAM-01",
+    "item_to_photograph": "Iittala Teema plate, white, front + back stamp",
+    "supplementary_voice": "Pohjassa leima, ei naarmuja"
+  },
+  {
+    "case_id": "CAM-02",
+    "item_to_photograph": "Moomin mug, any design",
+    "supplementary_voice": "Kuva näkyy molemmin puolin"
+  },
+  {
+    "case_id": "CAM-03",
+    "item_to_photograph": "Children's winter overall with brand label visible",
+    "supplementary_voice": "Koko satakymmenen"
+  },
+  {
+    "case_id": "CAM-04",
+    "item_to_photograph": "Paperback novel cover",
+    "supplementary_voice": ""
+  },
+  {
+    "case_id": "CAM-05",
+    "item_to_photograph": "Pair of sneakers, side + sole",
+    "supplementary_voice": "Koko 42, pohjat kuluneet"
+  },
+  {
+    "case_id": "CAM-06",
+    "item_to_photograph": "Glass vase without visible markings",
+    "supplementary_voice": "Saattaa olla Nuutajärveä"
+  },
+  {
+    "case_id": "CAM-07",
+    "item_to_photograph": "Small kitchen appliance with nameplate",
+    "supplementary_voice": "Testattu, toimii"
+  },
+  {
+    "case_id": "CAM-08",
+    "item_to_photograph": "Wooden toy train set",
+    "supplementary_voice": "Kaikki osat mukana"
+  }
+]

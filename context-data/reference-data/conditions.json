@@ -1,0 +1,22 @@
+{
+  "uusi": {
+    "en": "New with tags",
+    "factor": 1.8
+  },
+  "erinomainen": {
+    "en": "Excellent",
+    "factor": 1.3
+  },
+  "hyvä": {
+    "en": "Good",
+    "factor": 1.0
+  },
+  "kohtalainen": {
+    "en": "Fair",
+    "factor": 0.6
+  },
+  "huono": {
+    "en": "Poor",
+    "factor": 0.3
+  }
+}

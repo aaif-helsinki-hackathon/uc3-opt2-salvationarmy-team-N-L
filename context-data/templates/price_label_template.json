@@ -1,0 +1,73 @@
+{
+  "label_size_mm": [
+    50,
+    30
+  ],
+  "printer_dpi": 203,
+  "fields": [
+    {
+      "name": "store_name",
+      "font_pt": 6,
+      "pos_mm": [
+        2,
+        26
+      ]
+    },
+    {
+      "name": "title_fi",
+      "font_pt": 7,
+      "bold": true,
+      "pos_mm": [
+        2,
+        21
+      ],
+      "max_chars": 32
+    },
+    {
+      "name": "size_or_detail",
+      "font_pt": 6,
+      "pos_mm": [
+        2,
+        17.5
+      ]
+    },
+    {
+      "name": "price",
+      "font_pt": 14,
+      "bold": true,
+      "pos_mm": [
+        48,
+        15
+      ],
+      "align": "right",
+      "format": "{:,2f} €"
+    },
+    {
+      "name": "label_notes",
+      "font_pt": 5,
+      "pos_mm": [
+        2,
+        14
+      ]
+    },
+    {
+      "name": "barcode",
+      "type": "code128",
+      "value": "product_id",
+      "pos_mm": [
+        2,
+        2
+      ],
+      "height_mm": 9
+    },
+    {
+      "name": "product_id_text",
+      "font_pt": 5,
+      "pos_mm": [
+        30,
+        2
+      ]
+    }
+  ],
+  "price_format": "comma decimal, euro sign after, e.g. '12,50 €'"
+}

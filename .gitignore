@@ -1,0 +1,25 @@
+# Keep real credentials and local environment files out of the repository.
+.env
+.env.*
+!.env.example
+!.env.*.example
+solution/.env
+solution/.env.*
+!solution/.env.example
+
+# Add generated/dependency exclusions appropriate to your implementation.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local persistent Chroma binary vector store & temporary audio workspace
+# (Rebuild cleanly after cloning via: cd solution && python build_index.py)
+chroma_store/
+solution/chroma_store/
+transcriber_workspace/
+solution/transcriber_workspace/
+*.wav

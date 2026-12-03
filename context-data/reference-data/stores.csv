@@ -1,0 +1,15 @@
+store_id,store_name,city,price_zone,label_printer,has_camera_station
+S01,Pelastusarmeijan kirpputori Helsinki Kallio,Helsinki,A,Zebra ZD421,True
+S02,Pelastusarmeijan kirpputori Helsinki Itäkeskus,Helsinki,A,Zebra ZD421,False
+S03,Pelastusarmeijan kirpputori Espoo Leppävaara,Espoo,A,Brother QL-820NWB,False
+S04,Pelastusarmeijan kirpputori Vantaa Tikkurila,Vantaa,A,Brother QL-820NWB,False
+S05,Pelastusarmeijan kirpputori Tampere Hervanta,Tampere,B,Zebra ZD421,True
+S06,Pelastusarmeijan kirpputori Turku Keskusta,Turku,B,Zebra ZD421,False
+S07,Pelastusarmeijan kirpputori Oulu Limingantulli,Oulu,B,Brother QL-820NWB,True
+S08,Pelastusarmeijan kirpputori Jyväskylä Seppälä,Jyväskylä,B,Brother QL-820NWB,False
+S09,Pelastusarmeijan kirpputori Lahti Keskusta,Lahti,B,Zebra ZD421,False
+S10,Pelastusarmeijan kirpputori Kuopio Petonen,Kuopio,B,Zebra ZD421,False
+S11,Pelastusarmeijan kirpputori Pori Keskusta,Pori,B,Brother QL-820NWB,False
+S12,Pelastusarmeijan kirpputori Joensuu Keskusta,Joensuu,B,Brother QL-820NWB,False
+S13,Pelastusarmeijan kirpputori Lappeenranta Keskusta,Lappeenranta,B,Brother QL-820NWB,False
+S14,Pelastusarmeijan kirpputori Vaasa Keskusta,Vaasa,B,Zebra ZD421,False
