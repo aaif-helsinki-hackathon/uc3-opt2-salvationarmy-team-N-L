@@ -87,5 +87,48 @@
       "color": "valkoinen",
       "quantity": 1
     }
+  },
+  {
+    "product_id": "PA-S01-00000003",
+    "store_id": "S01",
+    "category_code": "HUO-ISO",
+    "title_fi": "Artek tuoli",
+    "condition": "hyvä",
+    "recommended_price_eur": 125.0,
+    "final_price_eur": 125.0,
+    "price_source": "ai_recommendation_accepted",
+    "label_notes": [],
+    "route": "sell",
+    "input_mode": "voice+ai",
+    "registered_at": "2026-12-03T14:57:54+02:00",
+    "registered_by": "E194",
+    "description_fi": "Hyvässä kunnossa, puuta.",
+    "brand": "Artek",
+    "attributes": {
+      "material": "puu",
+      "type": "tuoli"
+    }
+  },
+  {
+    "product_id": "PA-S01-00000004",
+    "store_id": "S01",
+    "category_code": "VAA-MIE-PAI",
+    "title_fi": "H&M valkoinen T-paita M",
+    "condition": "hyvä",
+    "recommended_price_eur": 5.5,
+    "final_price_eur": 5.5,
+    "price_source": "ai_recommendation_accepted",
+    "label_notes": [],
+    "route": "sell",
+    "input_mode": "voice+ai",
+    "registered_at": "2026-12-03T15:00:45+02:00",
+    "registered_by": "E194",
+    "description_fi": "Hyvässä kunnossa.",
+    "brand": "H&M",
+    "attributes": {
+      "size": "M",
+      "color": "valkoinen",
+      "quantity": 1
+    }
   }
 ]
