@@ -22,3 +22,4 @@ Sorting-room employees across the Salvation Army's (*Pelastusarmeija*) 14 charit
 - **Code/configuration:** Runnable Python & Streamlit implementation in [`solution/`](solution/) ([setup guide](solution/README.md)).
 - **Context and sample inputs:** Synthetic reference data, 2026 sales history, voice transcripts, and `50 × 30 mm` sticker template in [`context-data/`](context-data/).
 - **Sample outputs:** Actual generated product records (`approved_records.json`) and rendered barcode stickers (`sample_price_label.html`) in [`sample-outputs/`](sample-outputs/) ([inspection notes](sample-outputs/README.md)).
+- **Demo video:** https://youtu.be/BJMTRDgxPyw
